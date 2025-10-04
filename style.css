@@ -1,0 +1,129 @@
+:root{
+    --bg:#eef7ea;
+    --grid:#cfe5c7;
+    --card:#ffffff;
+    --text:#1f2d1f;
+    --muted:#516451;
+    --btn:#1f7a3a;
+    --btn-hover:#259047;
+    --accent:#6bbf59;
+    --shadow:0 10px 25px rgba(0,0,0,.08);
+  }
+  
+  *{box-sizing:border-box}
+  html,body{height:100%}
+  body{
+    margin:0;
+    font-family:system-ui,Segoe UI,Roboto,Arial,sans-serif;
+    color:var(--text);
+    background:var(--bg);
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+  }
+  
+  .site-header{
+    width:100%;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    padding:16px 12px 8px;
+  }
+  .site-header h1{
+    margin:0;
+    font-weight:800;
+    letter-spacing:.3px;
+    text-align:center;
+    color:var(--muted);
+  }
+  .site-header .subtitle{
+    margin:4px 0 0;
+    color:var(--muted);
+    font-weight:500;
+  }
+  
+  .container{
+    width:min(1100px, 96vw);
+    display:flex;
+    flex-direction:column; /* game on top */
+    align-items:center;
+    gap:14px;
+    padding:10px 12px 28px;
+  }
+  
+  #game{
+    width:100%;
+    max-width:1000px;
+    background:#dff0d5;
+    border:2px solid #b7d3ad;
+    border-radius:14px;
+    box-shadow:var(--shadow);
+  }
+  
+  /* UI card under the game */
+  .card{
+    width:100%;
+    max-width:1000px;
+    background:var(--card);
+    border:1px solid #e6eee3;
+    border-radius:14px;
+    padding:14px 16px;
+    box-shadow:var(--shadow);
+  }
+  
+  .row{display:flex; flex-wrap:wrap; align-items:center; gap:12px; margin:6px 0}
+  .stats span{padding-right:10px; border-right:1px solid #e9efe7}
+  .stats span:last-child{border-right:none; padding-right:0}
+  
+  button{
+    background:var(--btn);
+    color:#fff;
+    border:none;
+    padding:9px 14px;
+    border-radius:10px;
+    font-weight:600;
+    cursor:pointer;
+    transition:transform .06s ease, background .2s ease;
+  }
+  button:hover{background:var(--btn-hover)}
+  button:active{transform:translateY(1px)}
+  
+  .overview{
+    margin: 6px 0 10px;
+    color: var(--muted);
+    font-size: 0.95rem;
+  }
+  
+  /* Tiny legend with colored dots/squares */
+  .legend{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px 12px;
+    margin: 2px 0 10px;
+  }
+  .badge{
+    display:inline-flex;
+    align-items:center;
+    gap:8px;
+    background:#f3f8f0;
+    border:1px solid #e6eee3;
+    padding:6px 10px;
+    border-radius:999px;
+    font-size:.9rem;
+    color:#344b34;
+  }
+  .badge .dot{
+    width:12px; height:12px; border-radius:50%;
+    display:inline-block; border:1px solid rgba(0,0,0,.15);
+  }
+  .badge .square{
+    width:12px; height:12px; border-radius:3px;
+    display:inline-block; border:1px solid rgba(0,0,0,.15);
+  }
+  
+  /* Small screens */
+  @media (max-width: 720px){
+    #game{height:auto}
+    .stats{gap:8px}
+  }
+  

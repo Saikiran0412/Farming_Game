@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Farmer Harvest</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <h1>Farmer Harvest</h1>
+    <p class="subtitle">Collect crops, beat the AI, and clear all levels.</p>
+  </header>
+
+  <main class="container">
+    <!-- Game first (on top) -->
+    <canvas id="game" width="900" height="540" aria-label="farmer harvest canvas"></canvas>
+
+    <!-- UI under the game -->
+    <div id="ui" class="card">
+      <div class="row">
+        <button id="btnStart">Start</button>
+        <button id="btnReset">Reset</button>
+        <span id="status">Menu</span>
+      </div>
+
+      <div class="row stats">
+        <span>Score: <strong id="score">0</strong></span>
+        <span>AI: <strong id="aiScore">0</strong></span>
+        <span>Time: <strong id="time">60</strong>s</span>
+        <span>Goal: <strong id="goal">15</strong> crops</span>
+      </div>
+
+      <p class="overview">
+        Beat the AI by harvesting faster! Yellow = 1 pt, Orange = 2 pts, Green = 3 pts.
+        Crows cost time, blue boosts speed.
+      </p>
+
+      <div class="legend">
+        <span class="badge"><span class="dot" style="background:#ffd54d"></span>Yellow +1</span>
+        <span class="badge"><span class="dot" style="background:#ff9800"></span>Orange +2</span>
+        <span class="badge"><span class="dot" style="background:#66bb6a"></span>Green +3</span>
+        <span class="badge"><span class="dot" style="background:#222"></span>Crow −3s</span>
+        <span class="badge"><span class="square" style="background:#66c2ff"></span>Speed Boost</span>
+        <span class="badge"><span class="square" style="background:#0b3a8b"></span>AI Farmer</span>
+      </div>
+
+      <div class="instructions">
+        <h3>How to Play</h3>
+        <ul>
+          <li>Move with ← ↑ → ↓ to collect crops. Avoid obstacles.</li>
+          <li>Press <kbd>P</kbd> to pause/resume.</li>
+        </ul>
+      </div>
+    </div>
+  </main>
+
+  <script type="module" src="./js/main.js"></script>
+  <noscript>This game requires JavaScript enabled.</noscript>
+</body>
+</html>

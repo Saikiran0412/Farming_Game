@@ -1,0 +1,8 @@
+{
+  "levels": [
+    { "goal": 10, "time": 50, "spawnEvery": 0.95, "cropWeights": {"yellow": 0.60, "orange": 0.28, "green": 0.12}, "crows": 0, "aiSpeed": 130 },
+    { "goal": 12, "time": 45, "spawnEvery": 0.75, "cropWeights": {"yellow": 0.50, "orange": 0.34, "green": 0.16}, "crows": 1, "aiSpeed": 150 },
+    { "goal": 15, "time": 40, "spawnEvery": 0.60, "cropWeights": {"yellow": 0.45, "orange": 0.35, "green": 0.20}, "crows": 2, "aiSpeed": 170 }
+  ],
+  "powerups": { "speedBoost": { "duration": 6, "multiplier": 1.5, "chanceEvery": 12 } }
+}
